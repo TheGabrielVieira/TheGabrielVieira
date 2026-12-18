@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi,%20I%27m%20Gabriel%20Viera&fontSize=42&fontAlignY=38&animation=fadeIn"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=Back-end+Developer;Java+%7C+PHP+%7C+Python;Clean+Code+%26+SOLID;Microservices+%26+DDD" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=ffdd54&center=true&vCenter=true&width=650&lines=Back-end+Developer;Java+%7C+Javascript+%7C+Python;Clean+Code+%26+SOLID;Microservices+%26+DDD" alt="Typing SVG" />
 </a>
 
 <p>
@@ -15,7 +15,7 @@
 
 ### About Me
 
-I'm **Gabriel**, a Back-end Developer with experience in **Java**, **PHP**, **Python**, and **Databases** (MySQL), currently based in Brazil.  
+I'm **Gabriel**, a Back-end Developer with experience in **Java**, **Javascript**, **Python**, and **Databases** (MySQL), currently based in Brazil.  
 
 I’m working on personal projects, such as a Delivery App.  
 I’m also learning more about **Clean Code** and **SOLID** principles to build better projects, focusing on **Microservices** and **DDD (Domain-Driven Design)**.  
@@ -29,7 +29,7 @@ I’m also learning more about **Clean Code** and **SOLID** principles to build 
 - I enjoy traveling, working out, and photography.
 
 ### Tech Stack
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)  ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)   ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
