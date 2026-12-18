@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140&section=header&animation=fadeIn"/>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi,%20I%27m%20Gabriel%20Viera&fontSize=42&fontAlignY=38&animation=fadeIn"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=Back-end+Developer;Java+%7C+PHP+%7C+Python;Clean+Code+%26+SOLID;Microservices+%26+DDD" alt="Typing SVG" />
