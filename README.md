@@ -1,4 +1,15 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=75&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140&section=header&animation=fadeIn"/>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=650&lines=Back-end+Developer;Java+%7C+PHP+%7C+Python;Clean+Code+%26+SOLID;Microservices+%26+DDD" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://www.instagram.com/gabrielvieiramu_/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/gabrielvieiramu/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
+
+</div>
 
 ### About Me
 
