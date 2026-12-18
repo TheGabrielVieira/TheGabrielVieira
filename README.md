@@ -16,8 +16,7 @@
 ### About Me
 
 I'm **Gabriel**, a Back-end Developer with experience in **Java**, **Javascript**, **Python**, and **Databases** (MySQL), currently based in Brazil.  
-
-I’m working on personal projects, such as a Delivery App.  
+  
 I’m also learning more about **Clean Code** and **SOLID** principles to build better projects, focusing on **Microservices** and **DDD (Domain-Driven Design)**.  
 
 #### Ask me about...
